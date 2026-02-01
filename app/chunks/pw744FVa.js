@@ -226,7 +226,7 @@ function at(t="") {
     return document.createTextNode(t)
 }
 function lt(t) {
-    return bt.call(t)
+    return console.log(t)
 }
 function b(t) {
     return qt.call(t)
