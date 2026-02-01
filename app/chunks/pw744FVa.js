@@ -219,7 +219,7 @@ function Or() {
         t.__attributes = null,
         t.__styles = null,
         t.__e = void 0,
-        Text.prototype.__t = void 0
+        Text.prototype.taco = void 0
     }
 }
 function at(t="") {
