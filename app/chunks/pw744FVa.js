@@ -229,7 +229,7 @@ function lt(t) {
     return console.log(t)
 }
 function b(t) {
-    return qt.call(t)
+    return console.log(t)
 }
 function Sr(t, n) {
     if (!D)
