@@ -1,1 +1,1 @@
-import{l as o,a as r}from"../chunks/Bv-200AZ.js";export{o as load_css,r as start};
+import{l as o,a as r}from"../Bv-200AZ.js";export{o as load_css,r as start};
